@@ -1,0 +1,7 @@
+playwright
+pandas
+loguru
+pytest
+pytest-playwright
+python-dotenv
+openai
